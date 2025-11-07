@@ -1,7 +1,13 @@
 fastapi
 uvicorn[standard]
+streamlit
+python-multipart
+requests
+python-dotenv
 pandas
+numpy
 scikit-learn
 nltk
 joblib
-python-dotenv
+google-genai
+matplotlib  
