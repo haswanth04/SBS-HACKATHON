@@ -1,0 +1,39 @@
+# python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# virtual env
+venv/
+.env
+*.env
+
+# vscode / ide
+.vscode/
+.idea/
+
+# logs
+*.log
+
+# artifacts / models
+artifacts/*.joblib
+artifacts/*.pkl
+artifacts/*.bin
+
+# dataset (optional if you don’t want dataset pushed)
+dataset/*.csv
+
+# byte compiled
+*.pyo
+
+# cache
+.cache/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
